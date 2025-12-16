@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZYRAA Collections - Coming Soon</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Georgia', serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-image: url('Zyrabg.png');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      position: relative;
+      overflow: hidden;
+    }
+
+    body::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(245, 241, 237, 0.3);
+      z-index: 0;
+    }
+
+    .logo img {
+      max-width: 100px;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .container {
+      text-align: center;
+      padding: 40px;
+      position: relative;
+      z-index: 1;
+      max-width: 800px;
+    }
+
+    .logo {
+      margin-bottom: 60px;
+      animation: fadeInDown 1s ease-out;
+    }
+
+    h1 {
+      font-size: 72px;
+      color: #6b4e3d;
+      margin-bottom: 30px;
+      font-weight: 300;
+      letter-spacing: 2px;
+      animation: fadeInUp 1s ease-out 0.3s both;
+    }
+
+    .subtitle {
+      font-size: 18px;
+      color: #8b7d6b;
+      margin-bottom: 50px;
+      line-height: 1.6;
+      animation: fadeInUp 1s ease-out 0.6s both;
+    }
+
+    .notify-btn {
+      background: white;
+      color: #4a3f35;
+      border: none;
+      padding: 18px 50px;
+      font-size: 14px;
+      letter-spacing: 3px;
+      cursor: pointer;
+      border-radius: 50px;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      animation: fadeInUp 1s ease-out 0.9s both;
+      font-weight: 500;
+    }
+
+    .notify-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+      background: #f8f8f8;
+    }
+
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 20px;
+      animation: fadeInUp 1s ease-out 1.2s both;
+    }
+
+    .social-icon img {
+      width: 100px;
+      height: 100px;
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+
+    .social-icon img:hover {
+      transform: translateY(-3px);
+    }
+
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 48px;
+      }
+      .subtitle {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">
+      <img src="zyralogo.png" alt="ZYRAA Collections Logo">
+    </div>
+
+    <h1>Launching<br>soon!</h1>
+    <p class="subtitle">We are currently making some<br>improvements to our website!</p>
+    <button class="notify-btn" onclick="notifyMe()">NOTIFY ME</button>
+
+    <div class="social-icons">
+      <a href="https://www.instagram.com/zy.ra.a/" class="social-icon" aria-label="Instagram">
+        <img src="instagram.png" alt="Instagram Logo">
+      </a>
+    </div>
+  </div>
+
+  <script>
+    function notifyMe() {
+      const email = prompt('Enter your email to get notified:');
+      if (email && email.includes('@')) {
+        alert('Thank you! We will notify you when we launch.');
+      } else if (email) {
+        alert('Please enter a valid email address.');
+      }
+    }
+  </script>
+</body>
+</html>
