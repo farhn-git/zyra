@@ -15,6 +15,7 @@
       font-family: 'Georgia', serif;
       min-height: 100vh;
       display: flex;
+      flex-direction: column;
       align-items: center;
       justify-content: center;
       background-image: url('Zyrabg.png');
@@ -36,13 +37,6 @@
       z-index: 0;
     }
 
-    .logo img {
-      max-width: 100px;
-      height: auto;
-      display: block;
-      margin: 0 auto;
-    }
-
     .container {
       text-align: center;
       padding: 40px;
@@ -51,8 +45,11 @@
       max-width: 800px;
     }
 
-    .logo {
-      margin-bottom: 60px;
+    .logo img {
+      max-width: 200px;
+      height: auto;
+      display: block;
+      margin: 0 auto 60px;
       animation: fadeInDown 1s ease-out;
     }
 
@@ -98,13 +95,13 @@
       display: flex;
       justify-content: center;
       gap: 30px;
-      margin-top: 20px;
+      margin-top: 40px;
       animation: fadeInUp 1s ease-out 1.2s both;
     }
 
     .social-icon img {
-      width: 100px;
-      height: 100px;
+      width: 60px;
+      height: 60px;
       transition: all 0.3s ease;
       cursor: pointer;
     }
@@ -113,35 +110,29 @@
       transform: translateY(-3px);
     }
 
+    .footer {
+      position: relative;
+      z-index: 1;
+      margin-top: 60px;
+      font-size: 14px;
+      color: #6b4e3d;
+      text-align: center;
+      opacity: 0.8;
+    }
+
     @keyframes fadeInDown {
-      from {
-        opacity: 0;
-        transform: translateY(-30px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
     }
 
     @keyframes fadeInUp {
-      from {
-        opacity: 0;
-        transform: translateY(30px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
     }
 
     @media (max-width: 768px) {
-      h1 {
-        font-size: 48px;
-      }
-      .subtitle {
-        font-size: 16px;
-      }
+      h1 { font-size: 48px; }
+      .subtitle { font-size: 16px; }
     }
   </style>
 </head>
@@ -159,6 +150,10 @@
       <a href="https://www.instagram.com/zy.ra.a/" class="social-icon" aria-label="Instagram">
         <img src="instagram.png" alt="Instagram Logo">
       </a>
+    </div>
+
+    <div class="footer">
+      ©2024 by ZYRAA. Powered and secured by Webs
     </div>
   </div>
 
